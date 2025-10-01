@@ -18,3 +18,8 @@ If you have created a level you can easily test it by clicking on the test butto
 When you have created a level and are done editing, you can export it in order to use it in the game. 
 
 When you click on the save button it saves the current level to "res://Scenes/LevelEditor/saved_level.tscn". You can then move and rename this file to the correct place and give it a descriptive name. If you want to make sure it shows up in the level selector, make sure to also create a levelbase resource with the new level as the scene.
+
+## Editing an existing level
+Levels made with the level editor can still be edited after you have worked on a different level.
+When the level editor starts it checks if the file 'saved_level.tscn' exists in the LevelEditor folder, if it does, it loads it.
+Make sure you use the exact name as shown here and that you put it in the correct folder, otherwise it will fail to find it.
