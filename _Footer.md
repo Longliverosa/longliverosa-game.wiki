@@ -1,0 +1,1 @@
+_The LongLiveRosa community projects are not associated with DougDoug the Monterey Bay Aquarium or any other organization._
